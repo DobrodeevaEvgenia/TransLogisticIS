@@ -17,8 +17,11 @@ namespace TransLogisticIS
 
         private void LoadData()
         {
-            var users = _context.Polzovatel.ToList();
-            UsersGrid.ItemsSource = users;
+            // Загружаем данные из таблицы polzovatel (пользователи)
+            // ВНИМАНИЕ: название свойства может отличаться!
+            // Возможные варианты: Polzovatels, Polzovatel, Polzovateli
+            var users = _context.Polzovatel.ToList();  // ← проверьте точное название!
+            UserGrid.ItemsSource = users;
         }
     }
 }
