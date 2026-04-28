@@ -1,6 +1,9 @@
 ﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
-                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:converters="clr-namespace:TransLogisticIS.Converters">
 
+        <!-- Конвертеры -->
+    <converters:BoolToVisibilityConverter x:Key="BoolToVisibilityConverter"/>
     <!-- ========== ЦВЕТОВАЯ ПАЛИТРА ========== -->
     <SolidColorBrush x:Key="PrimaryBrush" Color="#1E3A8A"/>
     <SolidColorBrush x:Key="SecondaryBrush" Color="#3B82F6"/>
@@ -237,3 +240,4 @@
     </Style>
 
 </ResourceDictionary>
+  
