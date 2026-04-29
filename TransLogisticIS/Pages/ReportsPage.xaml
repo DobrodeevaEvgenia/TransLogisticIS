@@ -1,0 +1,60 @@
+﻿<Page x:Class="TransLogisticIS.Pages.ReportsPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Отчёты"
+      Background="#F9FAFB">
+
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Заголовок -->
+        <TextBlock Text="Формирование отчётов"
+                   FontSize="24"
+                   FontWeight="Bold"
+                   Foreground="#1E3A8A"
+                   Margin="0,0,0,20"/>
+
+        <!-- Информационное сообщение -->
+        <Border Grid.Row="1"
+                Background="#E0E7FF"
+                CornerRadius="8"
+                Padding="15"
+                Margin="0,0,0,20">
+            <TextBlock Text="ℹ️ Страница формирования отчётов находится в разработке"
+                       FontSize="14"
+                       Foreground="#1E3A8A"
+                       TextWrapping="Wrap"/>
+        </Border>
+
+        <!-- Заглушка -->
+        <Border Grid.Row="2"
+                Background="White"
+                CornerRadius="8"
+                BorderBrush="#E5E7EB"
+                BorderThickness="1"
+                VerticalAlignment="Center"
+                HorizontalAlignment="Center"
+                Width="400"
+                Height="200">
+            <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
+                <TextBlock Text="📊"
+                           FontSize="48"
+                           HorizontalAlignment="Center"/>
+                <TextBlock Text="Функционал отчётов будет доступен в следующих версиях"
+                           FontSize="14"
+                           Foreground="#6B7280"
+                           TextWrapping="Wrap"
+                           TextAlignment="Center"
+                           Margin="20,10,20,20"/>
+                <TextBlock Text="Ожидайте обновления"
+                           FontSize="12"
+                           Foreground="#9CA3AF"
+                           HorizontalAlignment="Center"/>
+            </StackPanel>
+        </Border>
+    </Grid>
+</Page>

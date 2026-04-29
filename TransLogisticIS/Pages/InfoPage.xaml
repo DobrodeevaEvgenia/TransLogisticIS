@@ -1,0 +1,14 @@
+﻿<Page x:Class="TransLogisticIS.Pages.InfoPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="О системе"
+      Background="#F9FAFB">
+    <Grid Margin="20">
+        <StackPanel>
+            <TextBlock Text="О системе" FontSize="24" FontWeight="Bold" Foreground="#1E3A8A" Margin="0,0,0,20"/>
+            <TextBlock Text="ТрансЛогистик - Система управления перевозками" FontSize="16" Margin="0,0,0,10"/>
+            <TextBlock Text="Версия: 1.0.0" FontSize="14" Foreground="#6B7280" Margin="0,0,0,5"/>
+            <TextBlock Text="© 2026 ООО «ТрансЛогистик»" FontSize="14" Foreground="#6B7280" Margin="0,10,0,0"/>
+        </StackPanel>
+    </Grid>
+</Page>

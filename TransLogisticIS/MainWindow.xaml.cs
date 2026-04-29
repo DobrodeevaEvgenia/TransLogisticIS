@@ -1,20 +1,13 @@
-﻿using System;
-using System.Linq;
-using System.Windows;
-using Microsoft.EntityFrameworkCore;
-using TransLogisticIS.Data;
+﻿using System.Windows;
 using TransLogisticIS.ViewModels;
 
 namespace TransLogisticIS
 {
     public partial class MainWindow : Window
     {
-        private readonly TransLogisticContext _context;
-
         public MainWindow()
         {
             InitializeComponent();
-            _context = new TransLogisticContext();
 
             // Проверяем, авторизован ли пользователь
             if (AuthorizationViewModel.CurrentUser == null)
@@ -29,30 +22,8 @@ namespace TransLogisticIS
                 }
             }
 
-            // Устанавливаем информацию о пользователе
-            UserInfoText.Text = $"{AuthorizationViewModel.CurrentUser?.FullName} ({AuthorizationViewModel.CurrentUser?.UserType})";
-
-            LoadData();
-
-            Title = $"ТрансЛогистик - {AuthorizationViewModel.CurrentUser?.FullName}";
-        }
-
-        private void LoadData()
-        {
-            try
-            {
-                var users = _context.Polzovatel
-                    .Include(u => u.IdAvtorizaciiNavigation)
-                    .Include(u => u.IdTipaPolzovatelyaNavigation)
-                    .ToList();
-
-                UserGrid.ItemsSource = users;
-            }
-            catch (Exception ex)
-            {
-                MessageBox.Show($"Ошибка загрузки данных: {ex.Message}", "Ошибка",
-                    MessageBoxButton.OK, MessageBoxImage.Error);
-            }
+            // Обновляем заголовок окна с именем пользователя
+            Title = $"ТрансЛогистик - {AuthorizationViewModel.CurrentUser?.FullName} ({AuthorizationViewModel.CurrentUser?.UserType})";
         }
 
         /// <summary>
@@ -65,21 +36,13 @@ namespace TransLogisticIS
 
             if (result == MessageBoxResult.Yes)
             {
-                AuthorizationViewModel.Logout();
-
-                // Открываем окно авторизации
-                var authWindow = new AuthorizationWindow();
-                authWindow.Show();
+                // Вызываем выход из ViewModel
+                var mainViewModel = DataContext as MainWindowViewModel;
+                mainViewModel?.Logout();
 
                 // Закрываем текущее окно
                 this.Close();
             }
-        }
-
-        protected override void OnClosed(EventArgs e)
-        {
-            base.OnClosed(e);
-            _context.Dispose();
         }
     }
 }

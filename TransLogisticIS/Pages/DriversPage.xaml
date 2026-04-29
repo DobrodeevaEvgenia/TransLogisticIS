@@ -1,0 +1,44 @@
+﻿<Page x:Class="TransLogisticIS.Pages.DriversPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Водители"
+      Background="#F9FAFB">
+
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Заголовок -->
+        <TextBlock Text="Управление водителями"
+                   FontSize="24"
+                   FontWeight="Bold"
+                   Foreground="#1E3A8A"
+                   Margin="0,0,0,20"/>
+
+        <!-- Таблица водителей -->
+        <DataGrid x:Name="DriversGrid"
+                  Grid.Row="1"
+                  AutoGenerateColumns="True"
+                  BorderBrush="#E5E7EB"
+                  BorderThickness="1"
+                  RowHeight="40"
+                  GridLinesVisibility="Horizontal"
+                  AlternationCount="2"
+                  FontSize="13">
+            <DataGrid.RowStyle>
+                <Style TargetType="DataGridRow">
+                    <Style.Triggers>
+                        <Trigger Property="AlternationIndex" Value="0">
+                            <Setter Property="Background" Value="White"/>
+                        </Trigger>
+                        <Trigger Property="AlternationIndex" Value="1">
+                            <Setter Property="Background" Value="#F9FAFB"/>
+                        </Trigger>
+                    </Style.Triggers>
+                </Style>
+            </DataGrid.RowStyle>
+        </DataGrid>
+    </Grid>
+</Page>

@@ -1,14 +1,45 @@
 ﻿<Application x:Class="TransLogisticIS.App"
              xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:viewModels="clr-namespace:TransLogisticIS.ViewModels"
+             xmlns:pages="clr-namespace:TransLogisticIS.Pages"
              StartupUri="MainWindow.xaml">
-    
+
     <Application.Resources>
         <ResourceDictionary>
+            <!-- DataTemplate для связывания ViewModel и Page -->
+            <DataTemplate DataType="{x:Type viewModels:DriversPageViewModel}">
+                <pages:DriversPage/>
+            </DataTemplate>
+
+            <DataTemplate DataType="{x:Type viewModels:VehiclesPageViewModel}">
+                <pages:VehiclesPage/>
+            </DataTemplate>
+
+            <DataTemplate DataType="{x:Type viewModels:TripsPageViewModel}">
+                <pages:TripsPage/>
+            </DataTemplate>
+
+            <DataTemplate DataType="{x:Type viewModels:CargoPageViewModel}">
+                <pages:CargoPage/>
+            </DataTemplate>
+
+            <DataTemplate DataType="{x:Type viewModels:ReportsPageViewModel}">
+                <pages:ReportsPage/>
+            </DataTemplate>
+
+            <DataTemplate DataType="{x:Type viewModels:SettingsPageViewModel}">
+                <pages:SettingsPage/>
+            </DataTemplate>
+
+            <DataTemplate DataType="{x:Type viewModels:InfoPageViewModel}">
+                <pages:InfoPage/>
+            </DataTemplate>
+
             <ResourceDictionary.MergedDictionaries>
                 <ResourceDictionary Source="/Resources/Themes/AppStyles.xaml"/>
             </ResourceDictionary.MergedDictionaries>
         </ResourceDictionary>
     </Application.Resources>
-    
+
 </Application>
