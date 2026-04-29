@@ -54,6 +54,7 @@ namespace TransLogisticIS.ViewModels
             var userRoleId = AuthorizationViewModel.CurrentUser?.UserTypeId ?? 0;
 
             AddMenuItem("Водители", "👥", new DriversPageViewModel());
+            AddMenuItem("Каталог", "📇", new CatalogPageViewModel());  // ← НОВЫЙ ПУНКТ
 
             if (userRoleId == 2 || userRoleId == 3 || userRoleId == 5)
             {

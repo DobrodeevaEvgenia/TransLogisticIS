@@ -7,7 +7,6 @@
 
     <Application.Resources>
         <ResourceDictionary>
-            <!-- DataTemplate для связывания ViewModel и Page -->
             <DataTemplate DataType="{x:Type viewModels:DriversPageViewModel}">
                 <pages:DriversPage/>
             </DataTemplate>
@@ -34,6 +33,10 @@
 
             <DataTemplate DataType="{x:Type viewModels:InfoPageViewModel}">
                 <pages:InfoPage/>
+            </DataTemplate>
+
+            <DataTemplate DataType="{x:Type viewModels:CatalogPageViewModel}">
+                <pages:CatalogPage/>
             </DataTemplate>
 
             <ResourceDictionary.MergedDictionaries>
