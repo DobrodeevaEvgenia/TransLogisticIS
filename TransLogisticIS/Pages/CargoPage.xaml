@@ -3,6 +3,7 @@
       xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
       Title="Грузы"
       Background="#F9FAFB">
+
     <Grid Margin="20">
         <TextBlock Text="Страница управления грузами"
                    FontSize="24"

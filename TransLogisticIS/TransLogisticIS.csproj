@@ -160,11 +160,11 @@
     <Compile Include="Pages\DriversPage.xaml.cs">
       <DependentUpon>DriversPage.xaml</DependentUpon>
     </Compile>
-    <Compile Include="Pages\CargoPage.xaml.cs">
-      <DependentUpon>CargoPage.xaml</DependentUpon>
-    </Compile>
     <Compile Include="Pages\InfoPage.xaml.cs">
       <DependentUpon>InfoPage.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\CargoPage.xaml.cs">
+      <DependentUpon>CargoPage.xaml</DependentUpon>
     </Compile>
     <Compile Include="Pages\CatalogPage.xaml.cs">
       <DependentUpon>CatalogPage.xaml</DependentUpon>
@@ -210,11 +210,11 @@
       <SubType>Designer</SubType>
       <Generator>MSBuild:Compile</Generator>
     </Page>
-    <Page Include="Pages\CargoPage.xaml">
+    <Page Include="Pages\InfoPage.xaml">
       <SubType>Designer</SubType>
       <Generator>MSBuild:Compile</Generator>
     </Page>
-    <Page Include="Pages\InfoPage.xaml">
+    <Page Include="Pages\CargoPage.xaml">
       <SubType>Designer</SubType>
       <Generator>MSBuild:Compile</Generator>
     </Page>

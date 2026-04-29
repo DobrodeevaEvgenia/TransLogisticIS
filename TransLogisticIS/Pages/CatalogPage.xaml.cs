@@ -12,13 +12,25 @@ using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
+using TransLogisticIS.ViewModels;
+
 namespace TransLogisticIS.Pages
 {
     public partial class CatalogPage : Page
     {
+        private CatalogPageViewModel _viewModel;
+
         public CatalogPage()
         {
             InitializeComponent();
+        }
+
+        private void ResetFiltersButton_Click(object sender, RoutedEventArgs e)
+        {
+            if (DataContext is CatalogPageViewModel vm)
+            {
+                vm.ResetFilters();
+            }
         }
     }
 }
